@@ -1,0 +1,89 @@
+{
+  "images": 266,
+  "thresholds": {
+    "0.25": {
+      "images_with_any_detection": 171,
+      "false_positive_image_rate": 0.6428571428571429,
+      "detections_on_clean_images": 1259,
+      "detections_per_image": 4.7330827067669174,
+      "detections_by_class": {
+        "crack": 1085,
+        "resin": 143,
+        "marrow": 27,
+        "quartzity": 2,
+        "dead_knot": 1,
+        "scratch": 1
+      },
+      "images_with_detection_by_class": {
+        "crack": 153,
+        "resin": 50,
+        "marrow": 21,
+        "quartzity": 2,
+        "dead_knot": 1,
+        "scratch": 1
+      }
+    },
+    "0.5": {
+      "images_with_any_detection": 80,
+      "false_positive_image_rate": 0.3007518796992481,
+      "detections_on_clean_images": 286,
+      "detections_per_image": 1.0751879699248121,
+      "detections_by_class": {
+        "crack": 273,
+        "resin": 8,
+        "marrow": 5
+      },
+      "images_with_detection_by_class": {
+        "crack": 75,
+        "resin": 8,
+        "marrow": 5
+      }
+    },
+    "0.65": {
+      "images_with_any_detection": 30,
+      "false_positive_image_rate": 0.11278195488721804,
+      "detections_on_clean_images": 52,
+      "detections_per_image": 0.19548872180451127,
+      "detections_by_class": {
+        "crack": 49,
+        "resin": 1,
+        "marrow": 2
+      },
+      "images_with_detection_by_class": {
+        "crack": 27,
+        "resin": 1,
+        "marrow": 2
+      }
+    },
+    "0.75": {
+      "images_with_any_detection": 4,
+      "false_positive_image_rate": 0.015037593984962405,
+      "detections_on_clean_images": 4,
+      "detections_per_image": 0.015037593984962405,
+      "detections_by_class": {
+        "crack": 3,
+        "marrow": 1
+      },
+      "images_with_detection_by_class": {
+        "crack": 3,
+        "marrow": 1
+      }
+    },
+    "0.85": {
+      "images_with_any_detection": 0,
+      "false_positive_image_rate": 0.0,
+      "detections_on_clean_images": 0,
+      "detections_per_image": 0.0,
+      "detections_by_class": {},
+      "images_with_detection_by_class": {}
+    },
+    "0.9": {
+      "images_with_any_detection": 0,
+      "false_positive_image_rate": 0.0,
+      "detections_on_clean_images": 0,
+      "detections_per_image": 0.0,
+      "detections_by_class": {},
+      "images_with_detection_by_class": {}
+    }
+  }
+}

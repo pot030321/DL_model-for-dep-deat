@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.cache
+source_data/
+source_yolo/
+data/
+normal_images/
+runs/

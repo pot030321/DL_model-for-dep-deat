@@ -1,0 +1,116 @@
+{
+  "task": "multi-class wood surface defect detection",
+  "classes": [
+    "live_knot",
+    "dead_knot",
+    "knot_with_crack",
+    "crack",
+    "resin",
+    "marrow",
+    "quartzity",
+    "knot_missing",
+    "blue_stain",
+    "overgrown",
+    "hole",
+    "blister",
+    "scratch"
+  ],
+  "mapping": {
+    "wood_source": {
+      "live_knot": 0,
+      "dead_knot": 1,
+      "knot_with_crack": 2,
+      "crack": 3,
+      "resin": 4,
+      "marrow": 5,
+      "quartzity": 6,
+      "knot_missing": 7,
+      "blue_stain": 8,
+      "overgrown": 9
+    },
+    "water_source_class_order": [
+      "hole",
+      "blister",
+      "crack",
+      "scratch"
+    ],
+    "water_source_to_model": {
+      "hole": 10,
+      "blister": 11,
+      "crack": 3,
+      "scratch": 12
+    },
+    "shared_class": "crack"
+  },
+  "split": {
+    "large_scale_wood": "sha256 by image id: 80% train, 10% val, 10% test; rare classes stratified into val/test",
+    "water_based_original": "sha256 by base image id: 70% train, 15% val, 15% test; augmented siblings excluded"
+  },
+  "class_balancing": {
+    "method": "training-image repeat factor, max 8x",
+    "target_boxes_per_class": 1000
+  },
+  "counts": {
+    "train": {
+      "unique_images": 16375,
+      "images_after_sampling": 20028,
+      "boxes_after_sampling": 46076,
+      "boxes_per_class": {
+        "live_knot": 18973,
+        "dead_knot": 10917,
+        "knot_with_crack": 1973,
+        "crack": 2623,
+        "resin": 3159,
+        "marrow": 1896,
+        "quartzity": 1696,
+        "knot_missing": 1199,
+        "blue_stain": 608,
+        "overgrown": 56,
+        "hole": 952,
+        "blister": 904,
+        "scratch": 1120
+      }
+    },
+    "val": {
+      "unique_images": 2144,
+      "images_after_sampling": 2144,
+      "boxes_after_sampling": 4643,
+      "boxes_per_class": {
+        "live_knot": 2143,
+        "dead_knot": 1200,
+        "knot_with_crack": 230,
+        "crack": 281,
+        "resin": 368,
+        "marrow": 118,
+        "quartzity": 117,
+        "knot_missing": 51,
+        "blue_stain": 10,
+        "overgrown": 1,
+        "hole": 37,
+        "blister": 49,
+        "scratch": 38
+      }
+    },
+    "test": {
+      "unique_images": 2092,
+      "images_after_sampling": 2092,
+      "boxes_after_sampling": 4659,
+      "boxes_per_class": {
+        "live_knot": 2163,
+        "dead_knot": 1202,
+        "knot_with_crack": 265,
+        "crack": 264,
+        "resin": 347,
+        "marrow": 120,
+        "quartzity": 124,
+        "knot_missing": 54,
+        "blue_stain": 10,
+        "overgrown": 2,
+        "hole": 32,
+        "blister": 28,
+        "scratch": 48
+      }
+    }
+  },
+  "unmapped_labels": {}
+}
